@@ -1,0 +1,16 @@
+yum update –y
+wget -O /etc/yum.repos.d/jenkins.repo \
+    https://pkg.jenkins.io/redhat-stable/jenkins.repo
+rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key
+yum upgrade
+yum install java-21-amazon-corretto -y
+yum install jenkins -y
+systemctl enable Jenkins
+systemctl start Jenkins
+systemctl status Jenkins
+yum install wget -y
+yum install git -y
+yum install maven
+vim /etc/fstab
+systemctl restart Jenkins
+reboot
